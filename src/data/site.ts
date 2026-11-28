@@ -51,3 +51,12 @@ export const reviews: { name: string; text: string }[] = [
   { name: 'A. Zsolt', text: 'Kiépített szakmai háttér, itt egy helyen mindent javítathatsz, nem kell szerelőtől- szerelőhöz rohangálni. Gyors, pontos ügyintézés, előzetes ár ajánlat egyeztetés, nincs meglepetés, zsákba macska!!! További sok sikert, sok ügyfelet kívánok!' },
   { name: 'M. Gábor', text: 'Megbízható, precíz munka, folyamatos kommunikáció és dokumentálás mellett! Nagyon ajánlom!' },
 ];
+
+
+// Autóbérlés blokk a szolgáltatások alatt. ZSÁ-val egyeztetni a szöveg miatt!
+export const rental = {
+  title: 'Autóbérlés',
+  text: 'Szüksége van autóra? Érdeklődjön telefonon a bérelhető járművekről és a feltételekről.',
+  cta: 'Érdeklődés telefonon',
+  imageAlt: 'Bérelhető járművek – Kalász Autószerviz',
+};
