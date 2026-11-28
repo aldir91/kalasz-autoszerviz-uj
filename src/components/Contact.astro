@@ -3,6 +3,7 @@ import { site } from '../data/site';
 const q = encodeURIComponent(`${site.address.street} ${site.address.zip} ${site.address.city}`);
 const embed = `https://www.google.com/maps?q=${q}&output=embed`;
 const route = `https://www.google.com/maps/dir/?api=1&destination=${q}`;
+const lunch = (site as { lunch?: string }).lunch;
 ---
 <section class="section section--alt" id="kapcsolat">
   <div class="wrap">
@@ -16,8 +17,10 @@ const route = `https://www.google.com/maps/dir/?api=1&destination=${q}`;
           <div><dt>Facebook</dt><dd><a href={site.facebook} target="_blank" rel="noopener">Kalász Autószerviz</a></dd></div>
           <div>
             <dt>Nyitvatartás</dt>
-            <dd><table class="hours"><tbody>{site.hours.map((h) => <tr><td>{h.days}</td><td>{h.time}</td></tr>)}</tbody></table>
-            <p class="hours-note">Ebédszünet: {site.lunch}</p></dd>
+            <dd>
+              <table class="hours"><tbody>{site.hours.map((h) => <tr><td>{h.days}</td><td>{h.time}</td></tr>)}</tbody></table>
+              {lunch && <p class="hours-note">Ebédszünet: {lunch}</p>}
+            </dd>
           </div>
         </dl>
         <a class="btn btn--red" style="margin-top:1.6rem" href={route} target="_blank" rel="noopener">Útvonaltervezés</a>
