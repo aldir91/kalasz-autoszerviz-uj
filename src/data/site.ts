@@ -16,9 +16,9 @@ export const site = {
   googleRating: { value: '5,0', label: 'közel 80 vélemény' },
     hours: [
     { days: 'Hétfő – Péntek', time: '08:00 – 17:00' },
-    { days: 'Ebédszünet', time: '12:00 – 12:30' },
     { days: 'Szombat – Vasárnap', time: 'Zárva' },
   ],
+    lunch: '12:00 – 12:30',
   // adatkezelési tájékoztató
   legal: { company: 'Nagy Ádám László E.V.', taxId: '59865825-2-24', regId: '57910084' },
 };
