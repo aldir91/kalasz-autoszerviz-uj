@@ -26,13 +26,13 @@ export const services = [
   { title: 'Fékjavítás', text: 'Féktárcsa, fékbetét, fékfolyadék csere – gyorsan és garanciával.' },
   { title: 'Futómű-javítás', text: 'Lengéscsillapító, stabilizátor, futómű geometria beállítás.' },
   { title: 'Motor diagnosztika', text: 'Bosch diagnosztika, hibakód olvasás, pontos hibafeltárás.' },
-  { title: 'Olajcsere', text: 'Motorolaj és szűrők cseréje márkafüggetlenül, minőségi alapanyagokkal.' },
   { title: 'Vezérlés és kuplung csere', text: 'Vezérműszíj, vezérműlánc, kuplung szett csere szakszerűen.' },
+  { title: 'Olajcsere', text: 'Motorolaj és szűrők cseréje márkafüggetlenül, minőségi alapanyagokkal.' },
+  { title: 'Automata váltó olajcsere', text: 'Automata sebességváltó olajcsere márkafüggetlenül, szakszerűen.' },
   { title: 'Elektromos hibák javítása', text: 'Elektromos rendszer diagnosztika és javítás minden márkára.' },
   { title: 'Műszaki vizsgára való felkészítés', text: 'Teljes körű átvizsgálás és felkészítés a műszaki vizsgára.' },
   { title: 'Általános karbantartás', text: 'Időszakos szervizelés, ellenőrzés, megelőző karbantartás.' },
-  { title: 'Automata váltó olajcsere', text: 'Automata sebességváltó olajcsere márkafüggetlenül, szakszerűen.' },
-  { title: 'Autóbérlés', text: 'Autót vagy kisbuszt keres? Érdeklődjön a bérelhető járművekről és a feltételekről.' },
+  { title: 'Szezonális átvizsgálás', text: 'Téli és nyári felkészítés: folyadékok, fékek, gumik és akkumulátor ellenőrzése.' },
 ];
 
 export const facts = [
