@@ -31,6 +31,8 @@ export const services = [
   { title: 'Elektromos hibák javítása', text: 'Elektromos rendszer diagnosztika és javítás minden márkára.' },
   { title: 'Műszaki vizsgára való felkészítés', text: 'Teljes körű átvizsgálás és felkészítés a műszaki vizsgára.' },
   { title: 'Általános karbantartás', text: 'Időszakos szervizelés, ellenőrzés, megelőző karbantartás.' },
+  { title: 'Automata váltó olajcsere', text: 'Automata sebességváltó olajcsere márkafüggetlenül, szakszerűen.' },
+  { title: 'Autóbérlés', text: 'Autót vagy kisbuszt keres? Érdeklődjön a bérelhető járművekről és a feltételekről.' },
 ];
 
 export const facts = [
