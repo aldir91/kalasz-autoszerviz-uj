@@ -98,6 +98,11 @@ for (let h = 8; h <= 16; h++) { times.push(`${String(h).padStart(2, '0')}:00`, `
   latest.setDate(latest.getDate() + 180);
   date.max = latest.toISOString().slice(0, 10);
 
+  const vinEl = document.getElementById('f-vin');
+  vinEl?.addEventListener('input', () => {
+    vinEl.value = vinEl.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+  });
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!form.reportValidity()) return;
