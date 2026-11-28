@@ -14,8 +14,9 @@ export const site = {
   // valós értékek, ha megvannak (null = nem jelenik meg)
   rating: null as null | { value: string; count: number },
   googleRating: { value: '5,0', label: 'közel 80 vélemény' },
-  hours: [
+    hours: [
     { days: 'Hétfő – Péntek', time: '08:00 – 17:00' },
+    { days: 'Ebédszünet', time: '12:00 – 12:30' },
     { days: 'Szombat – Vasárnap', time: 'Zárva' },
   ],
   // adatkezelési tájékoztató
