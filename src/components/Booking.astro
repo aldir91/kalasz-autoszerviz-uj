@@ -20,6 +20,7 @@ for (let h = 8; h <= 16; h++) { times.push(`${String(h).padStart(2, '0')}:00`, `
         <select id="f-service" name="Szolgaltatas" required>
           <option value="">Válasszon…</option>
           {services.map((s) => <option>{s.title}</option>)}
+          <option>Autóbérlés</option>
           <option>Egyéb</option>
         </select>
       </div>
